@@ -1,0 +1,75 @@
+.landing-container {
+  font-family: Book Antiqua, Arial, sans-serif;
+  background-color: #f5e6ca; 
+  color: #3e2723; 
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.landing-header {
+  background-color: #795548; 
+  color: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+}
+
+.logo-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.landing-logo {
+  height: 50px;
+}
+
+.logo-text {
+  font-weight: bold;
+  font-size: 1.5rem;
+  color: #ffeb3b; 
+}
+
+.landing-nav {
+  list-style: none;
+  display: flex;
+  gap: 1rem;
+  margin: 0;
+  padding: 0;
+}
+
+.btn-link {
+  background: transparent;
+  border: none;
+  color: #ffeb3b; 
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.btn-link:hover {
+  text-decoration: underline;
+}
+
+.landing-main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 2rem;
+}
+
+.landing-main h1 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.landing-footer {
+  background-color: #795548;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+}

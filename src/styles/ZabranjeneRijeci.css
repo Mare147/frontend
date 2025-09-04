@@ -1,0 +1,49 @@
+.zabranjene-wrapper {
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 20px;
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+.zabranjene-wrapper h2 {
+  color: var(--red);
+  margin-bottom: 20px;
+}
+
+.word-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.word-item {
+  padding: 8px 16px;
+  border-radius: 16px;
+  background: var(--rozasaslike);
+  color: var(--navy);
+  font-weight: 600;
+}
+
+.add-word-form {
+  margin-top: 20px;
+  display: flex;
+  gap: 10px;
+}
+
+.add-word-form input {
+  flex: 1;
+  padding: 10px;
+  border: 2px solid var(--blue);
+  border-radius: 10px;
+}
+
+.add-word-form button {
+  background: var(--red);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 10px 16px;
+  cursor: pointer;
+}

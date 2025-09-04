@@ -1,0 +1,29 @@
+.predavanja-wrapper {
+  max-width: 1000px;
+  margin: 30px auto;
+  padding: 20px;
+}
+
+.predavanje-card {
+  background: white;
+  padding: 20px;
+  border-radius: 16px;
+  margin-bottom: 20px;
+  border: 2px solid var(--blue);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.08);
+  transition: 0.2s;
+}
+
+.predavanje-card:hover {
+  transform: scale(1.01);
+}
+
+.predavanje-card h3 {
+  color: var(--navy);
+  margin-bottom: 10px;
+}
+
+.predavanje-card p {
+  color: #333;
+  font-size: 0.95rem;
+}

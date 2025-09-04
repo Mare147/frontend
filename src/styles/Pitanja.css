@@ -1,0 +1,36 @@
+.pitanja-wrapper {
+  max-width: 1000px;
+  margin: 30px auto;
+  padding: 20px;
+}
+
+.pitanje-card {
+  background: white;
+  padding: 20px;
+  border-radius: 16px;
+  margin-bottom: 20px;
+  border: 2px solid var(--dark-red);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.08);
+}
+
+.pitanje-card h3 {
+  color: var(--navy);
+  margin-bottom: 10px;
+}
+
+.pitanje-card p {
+  color: #444;
+  font-size: 0.95rem;
+}
+
+.odgovori {
+  margin-top: 12px;
+}
+
+.odgovor-item {
+  background: var(--cream);
+  border-radius: 10px;
+  padding: 10px;
+  margin-bottom: 8px;
+  border: 1px solid var(--blue);
+}
